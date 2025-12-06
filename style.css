@@ -1,0 +1,60 @@
+   body {
+       min-height: 100vh;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       font-family: Arial;
+       background: #eef8e8;
+   }
+
+
+   .border {
+       background: rgb(218, 248, 223);
+       width: 500px;
+       border-radius: 15px;
+       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+       padding: 30px;
+   }
+
+
+   h2 {
+       text-align: center;
+       color: green;
+   }
+
+   select,
+   button {
+       width: 100%;
+       padding: 12px;
+       margin: 10px 0;
+       font-size: 16px;
+       border-radius: 10px;
+       border: none;
+   }
+
+   option{
+    background-color: rgb(228, 249, 228);
+   }
+
+   button {
+       background-color: green;
+       color: black;
+       font-size: 20px;
+   }
+
+   #result {
+       margin-top: 20px;
+       padding: 15px;
+       background: rgb(209, 236, 208);
+       border-radius: 8px;
+       font-size: 16px;
+   }
+
+   ul {
+       list-style-type: none;
+       padding-left: 0;
+   }
+
+   li {
+       margin-bottom: 5px;
+   }
